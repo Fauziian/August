@@ -17,6 +17,7 @@ function figmaAssetResolver() {
 }
 
 export default defineConfig({
+  base: '/August/',
   server: {
     watch: {
       ignored: ['**/Mp3/**'],
